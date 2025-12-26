@@ -1,0 +1,135 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    xmlns:tools="http://schemas.android.com/tools"
+4    package="com.unity3d.player" >
+5
+6    <uses-sdk android:minSdkVersion="23" />
+7
+8    <uses-permission android:name="android.permission.INTERNET" />
+8-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:6:3-65
+8-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:6:20-62
+9
+10    <uses-feature android:glEsVersion="0x00030000" />
+10-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:8:3-52
+10-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:8:17-49
+11    <uses-feature
+11-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:9:3-91
+12        android:name="android.hardware.vulkan.version"
+12-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:9:17-63
+13        android:required="false" />
+13-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:9:64-88
+14    <uses-feature
+14-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:10:3-88
+15        android:name="android.hardware.touchscreen"
+15-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:10:17-60
+16        android:required="false" />
+16-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:10:61-85
+17    <uses-feature
+17-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:11:3-99
+18        android:name="android.hardware.touchscreen.multitouch"
+18-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:11:17-71
+19        android:required="false" />
+19-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:11:72-96
+20    <uses-feature
+20-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:12:3-108
+21        android:name="android.hardware.touchscreen.multitouch.distinct"
+21-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:12:17-80
+22        android:required="false" />
+22-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:12:81-105
+23
+24    <application
+24-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:14:3-47:17
+25        android:appCategory="game"
+25-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:15:7-33
+26        android:enableOnBackInvokedCallback="true"
+26-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:16:7-49
+27        android:extractNativeLibs="true" >
+27-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:17:7-39
+28
+29        <!-- Unity global metadata -->
+30        <meta-data
+30-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:20:5-69
+31            android:name="unity.splash-mode"
+31-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:20:16-48
+32            android:value="0" />
+32-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:20:49-66
+33        <meta-data
+33-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:21:5-74
+34            android:name="unity.splash-enable"
+34-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:21:16-50
+35            android:value="True" />
+35-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:21:51-71
+36        <meta-data
+36-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:22:5-78
+37            android:name="unity.launch-fullscreen"
+37-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:22:16-54
+38            android:value="True" />
+38-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:22:55-75
+39        <meta-data
+39-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:23:5-84
+40            android:name="unity.render-outside-safearea"
+40-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:23:16-60
+41            android:value="True" />
+41-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:23:61-81
+42        <meta-data
+42-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:24:5-81
+43            android:name="notch.config"
+43-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:24:16-43
+44            android:value="portrait|landscape" />
+44-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:24:44-78
+45        <meta-data
+45-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:25:5-84
+46            android:name="unity.auto-report-fully-drawn"
+46-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:25:16-60
+47            android:value="true" />
+47-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:25:61-81
+48        <meta-data
+48-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:26:5-78
+49            android:name="unity.strip-engine-code"
+49-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:26:16-54
+50            android:value="true" />
+50-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:26:55-75
+51        <meta-data
+51-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:27:5-80
+52            android:name="unity.auto-set-game-state"
+52-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:27:16-56
+53            android:value="true" />
+53-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:27:57-77
+54
+55        <!-- 🔥 CRITICAL: Force Unity to use OUR activity -->
+56        <activity
+56-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:30:5-45:16
+57            android:name="com.unity3d.player.UnityPlayerGameActivity"
+57-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:31:9-66
+58            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|                            navigation|orientation|screenLayout|uiMode|screenSize|                            smallestScreenSize|fontScale|layoutDirection|density"
+58-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:39:9-248
+59            android:enabled="true"
+59-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:32:9-31
+60            android:exported="true"
+60-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:33:9-32
+61            android:hardwareAccelerated="false"
+61-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:35:9-44
+62            android:launchMode="singleTask"
+62-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:34:9-40
+63            android:resizeableActivity="true"
+63-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:37:9-42
+64            android:screenOrientation="fullUser"
+64-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:36:9-45
+65            android:theme="@style/BaseUnityGameActivityTheme" >
+65-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:38:9-58
+66            <meta-data
+66-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:43:7-82
+67                android:name="unityplayer.UnityActivity"
+67-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:43:18-58
+68                android:value="true" />
+68-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:43:59-79
+69            <meta-data
+69-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:44:7-77
+70                android:name="android.app.lib_name"
+70-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:44:18-53
+71                android:value="game" />
+71-->C:\Users\ALEENA CAROLIN\Desktop\Anand\Code_ and_Projects\Wayfinder\unityLibrary\src\main\AndroidManifest.xml:44:54-74
+72        </activity>
+73    </application>
+74
+75</manifest>
